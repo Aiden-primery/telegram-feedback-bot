@@ -10,9 +10,11 @@ import aiosqlite
 
 
 TOKEN = os.getenv("BOT_TOKEN")
-ADMIN_USER = "@P0lym0rphism"
+ADMIN_ID = 1023957845
+
 bot = Bot(token=TOKEN)
 dp = Dispatcher(storage=MemoryStorage())
+
 
 
 class FeedbackForm(StatesGroup):
