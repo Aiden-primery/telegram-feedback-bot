@@ -1,3 +1,4 @@
+import os
 import asyncio
 import logging
 from aiogram import Bot, Dispatcher, types, F
@@ -8,7 +9,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 import aiosqlite
 
 
-TOKEN = "8823348089:AAHTWBwRr9qcsfcgqcHkD7-QuyuehZNDmg4"
+TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_USER = "@P0lym0rphism"
 bot = Bot(token=TOKEN)
 dp = Dispatcher(storage=MemoryStorage())
